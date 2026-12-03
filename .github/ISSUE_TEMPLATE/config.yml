@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Playbook & Documentation
+    url: https://minibox.cc/playbook/
+    about: Installation guides, CLI reference, and multi-agent workflows.
+  - name: CClink Discord Community
+    url: https://discord.gg/JVqTjPDZM
+    about: Ask questions, share agent setups, and chat with the community.
+  - name: Follow Updates on X
+    url: https://x.com/dxiaolong
+    about: Product updates and release announcements.
+  - name: Report a Security Vulnerability
+    url: https://github.com/cclink-app/cclink/security/advisories/new
+    about: Privately report security or privacy vulnerabilities via GitHub Security Advisories.

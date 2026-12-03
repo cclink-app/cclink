@@ -1,0 +1,91 @@
+name: Bug Report
+description: Report a bug in the CClink macOS App, iOS Companion, or CLI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue!
+        **Privacy Reminder:** Before submitting, please scrub any session tokens, private keys, personal account IDs, private IPs, or sensitive chat content from your logs and screenshots.
+        For security vulnerabilities, please use [GitHub Security Advisories](https://github.com/cclink-app/cclink/security/advisories/new) instead of a public issue.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Which CClink client or surface is affected?
+      options:
+        - macOS App
+        - iOS Companion
+        - CLI (macOS)
+        - CLI (Linux)
+        - CLI (Windows)
+        - Website / Playbook Docs
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: App / CLI Version
+      description: Run `cclink --version` or check the App About / Settings screen.
+      placeholder: "e.g., CLI 0.1.0-20261202r88 / Mac App 0.1.0 (b314) / iOS Companion 0.1.0 (b38)"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: OS & Local Agent Host (Optional)
+      description: OS version and connected AI terminal (if relevant).
+      placeholder: "e.g., macOS 15.x / iOS 18.x / Ubuntu 24.04; Claude Code, Codex, Antigravity, OpenClaw"
+    validations:
+      required: false
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Exact steps to reproduce the behavior.
+      placeholder: |
+        1. Run `...`
+        2. Open `...`
+        3. Observe `...`
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Scrubbed Diagnostics / Logs (Optional)
+      description: Paste relevant scrubbed output (e.g., `cclink --version`, `cclink status`, or redacted error messages). Do NOT include tokens, keys, private IPs, or personal data.
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-flight Checklist
+      options:
+        - label: I have searched existing issues to avoid duplicates.
+          required: true
+        - label: I have scrubbed all secrets, tokens, private IPs, and personal data from this report.
+          required: true

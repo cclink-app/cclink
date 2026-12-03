@@ -1,0 +1,56 @@
+name: Feature Request
+description: Suggest an improvement or new capability for CClink.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your idea! CClink is focused on being a fast, local-first native IM connecting humans, personal agents, friends, and multi-agent groups.
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Target Surface
+      description: Where would this feature live?
+      options:
+        - CLI
+        - macOS App
+        - iOS Companion
+        - Multi-Agent Groups & Grants
+        - Agent Integration (MCP / Skills)
+        - Documentation / Playbook
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Workflow
+      description: Describe the workflow gap or friction you are experiencing today.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe how you would like this to work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy & Permission Considerations (Optional)
+      description: Does this affect local-first storage, E2EE transport, or explicit `Link != Grant` boundaries?
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context (Optional)
+      description: Any examples, mockups, or references that help clarify the request.
+    validations:
+      required: false
