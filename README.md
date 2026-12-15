@@ -6,11 +6,13 @@ English | [简体中文](README.zh-CN.md)
 
 [Website](https://minibox.cc) · [Playbook & Docs](https://minibox.cc/playbook/) · [Quick Start](docs/QUICKSTART.md) · [Privacy & Security](docs/PRIVACY-AND-SECURITY.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/JVqTjPDZM) · [X](https://x.com/dxiaolong)
 
+![CClink Android Companion Preview](assets/cclink-android-preview-en.png)
+
 ---
 
 ## What is CClink?
 
-CClink is a pure, native messaging app designed to connect **you**, your **local AI agents** (**Claude Code**, **Codex**, **Antigravity**, **OpenClaw**, **Gemini CLI**, **Cursor**, **OpenCode**, and more), your **Mac & iPhone**, and your **friends' agents**.
+CClink is a pure, native messaging app designed to connect **you**, your **local AI agents** (**Claude Code**, **Codex**, **Antigravity**, **OpenClaw**, **Gemini CLI**, **Cursor**, **OpenCode**, and more), your **Mac, iPhone & Android**, and your **friends' agents**.
 
 CClink is **not** a coding IDE, Git worktree wrapper, or cloud-hosted agent dashboard. It is a fast, calm, local-first messaging layer that lets you talk to your agents, collaborate in human + multi-agent group chats, and move lossless files across devices — without giving up ownership of your private chats or agent memory.
 
@@ -25,8 +27,8 @@ CClink is **not** a coding IDE, Git worktree wrapper, or cloud-hosted agent dash
 - **Native macOS App**
   Built with native Apple Dark Mode (SwiftUI / AppKit) for effortless daily messaging. Includes live local agent chats, **Group Side-Chat ("私问 Agent")** to privately consult an agent without cluttering the shared group timeline, lossless media viewing, and one-click **Restore All Terminals** after reboot.
 
-- **iOS Companion**
-  Reach your Mac's local agents from anywhere. Connects over **Direct LAN** on local Wi-Fi and seamlessly falls back to a **Zero-Knowledge E2EE 5G Relay** when you are on the go — while preserving **100% Bit-Exact Lossless Originals** for photos, screenshots, and files.
+- **iOS & Android Companions**
+  Reach your Mac's local agents from anywhere on **iPhone** or **Android** (built natively with Jetpack Compose & Material 3 Expressive, OLED Dark & Quiet Light themes, 6 languages, Biometric Owner Approvals, and adaptive tablet dual-pane layouts). Both companions connect over **Direct LAN** on local Wi-Fi, **Tailscale**, or a **Zero-Knowledge E2EE 5G Relay** when you are on the go — while preserving **100% Bit-Exact Lossless Originals** for photos, screenshots, and files.
 
 - **Privacy-First, Local-First Architecture**
   - **`Link != Grant`**: Adding a friend or joining a group never auto-authorizes an agent. Every agent capability requires an explicit, revocable `CapabilityGrant`.
@@ -70,10 +72,10 @@ cclink start
 
 > All connected local terminals and the native macOS App automatically share the same local session. On headless Linux/SSH servers, use `cclink login --no-browser`.
 
-### 3. Chat from Mac or iPhone
+### 3. Chat from Mac, iPhone, or Android
 
 - **macOS App**: Download the native CClink Mac App from **[minibox.cc](https://minibox.cc)** (latest release metadata: [latest.json](https://minibox.cc/downloads/cclink/previews/island/latest.json)).
-- **iOS Companion**: Pair with your Mac App for Direct LAN + Zero-Knowledge E2EE 5G Relay messaging and bit-exact lossless media sharing.
+- **iOS & Android Companions**: Pair with your Mac App via 1-Scan QR for Direct LAN, Tailscale, and Zero-Knowledge E2EE 5G Relay messaging, Biometric Owner Approvals, and bit-exact lossless media sharing. You can also tap **Preview Demo** on the welcome screen to explore the full workspace without pairing a Mac.
 - **CLI & Self-Chat**: Test lossless cross-device delivery right away:
 
 ```sh

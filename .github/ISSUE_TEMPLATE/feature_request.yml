@@ -17,6 +17,7 @@ body:
         - CLI
         - macOS App
         - iOS Companion
+        - Android Companion
         - Multi-Agent Groups & Grants
         - Agent Integration (MCP / Skills)
         - Documentation / Playbook

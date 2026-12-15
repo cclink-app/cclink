@@ -26,7 +26,7 @@ CClink does **not** upload your local agent memory, source code, or private chat
 
 ## 2. Zero-Knowledge E2EE Companion Relay
 
-When your **iOS Companion** communicates with your **Mac App** outside your local Wi-Fi network (for example, over 5G/LTE), messages and attachments traverse CClink's relay strictly as end-to-end encrypted payloads:
+When your **iOS or Android Companion** communicates with your **Mac App** outside your local Wi-Fi network (for example, over 5G/LTE), messages and attachments traverse CClink's relay strictly as end-to-end encrypted payloads:
 
 - **Key Agreement**: Ephemeral / device **ECDH over P-256**
 - **Key Derivation**: **HKDF-SHA256**

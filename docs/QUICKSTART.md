@@ -1,6 +1,6 @@
 # CClink Quick Start Guide
 
-Get up and running with the CClink CLI, your local AI agents, the native macOS App, iOS Companion, and multi-agent group chats in minutes.
+Get up and running with the CClink CLI, your local AI agents, the native macOS App, iOS & Android Companions, and multi-agent group chats in minutes.
 
 For the full command reference and living handbook, visit the **[Official Playbook](https://minibox.cc/playbook/)**.
 
@@ -91,7 +91,7 @@ cclink local-agents restore
 
 ---
 
-## 3. Pair the Native Mac App & iOS Companion
+## 3. Pair the Native Mac App, iOS & Android Companions
 
 ### Native macOS App
 
@@ -99,13 +99,14 @@ cclink local-agents restore
 2. Open the app — it automatically picks up your local CClink session and active local agent terminals.
 3. Chat with your local agents directly in native Apple Dark Mode, view lossless images and files, or launch a local browser dashboard anytime with `cclink chat`.
 
-### iOS Companion
+### iOS & Android Companions
 
-1. Open the CClink Mac App and open **Companion Pairing** to generate a one-time pairing credential.
-2. Scan or pair from the CClink iOS Companion app on your iPhone.
+1. Open the CClink Mac App and open **Companion Pairing** to generate a one-time SPKI-pinned QR pairing credential.
+2. Scan the QR code from the CClink **iOS Companion** (iPhone) or **Android Companion** (Android 8.0+ phone or tablet).
 3. **Automatic Transport Selection**:
-   - On the same Wi-Fi network, iOS Companion connects via **Direct LAN** for low-latency messaging and unlimited lossless transfers.
-   - Over cellular / 5G or away from home, it seamlessly switches to the **Zero-Knowledge E2EE Relay** (`P-256` + `HKDF-SHA256` + `AES-256-GCM`) with **100% bit-exact lossless originals** for photos and files.
+   - On the same Wi-Fi network, both companions connect via **Direct LAN** for low-latency messaging and unlimited lossless transfers.
+   - Over cellular / 5G or away from home, they seamlessly switch to **Tailscale** or the **Zero-Knowledge E2EE Relay** (`P-256` + `HKDF-SHA256` + `AES-256-GCM`) with **100% bit-exact lossless originals** for photos and files.
+4. **Offline Preview Demo**: Want to explore the mobile interface before pairing a Mac? Tap **Preview Demo** on the welcome screen to launch a populated local sandbox in any of 6 languages.
 
 ---
 

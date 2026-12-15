@@ -6,11 +6,13 @@
 
 [官网下载](https://minibox.cc) · [官方 Playbook](https://minibox.cc/playbook/) · [快速开始](docs/QUICKSTART.md) · [隐私与安全架构](docs/PRIVACY-AND-SECURITY.md) · [更新日志](CHANGELOG.md) · [Discord](https://discord.gg/JVqTjPDZM) · [X](https://x.com/dxiaolong)
 
+![CClink Android 伴侣端预览](assets/cclink-android-preview-zh.png)
+
 ---
 
 ## 什么是 CClink？
 
-CClink 是一款纯粹的原生即时通讯工具，专门用于连接**你**、你本机的 **AI Agent**（**Claude Code**、**Codex**、**Antigravity**、**OpenClaw**、**Gemini CLI**、**Cursor**、**OpenCode** 等）、你的 **Mac 与 iPhone**，以及**好友的 Agent**。
+CClink 是一款纯粹的原生即时通讯工具，专门用于连接**你**、你本机的 **AI Agent**（**Claude Code**、**Codex**、**Antigravity**、**OpenClaw**、**Gemini CLI**、**Cursor**、**OpenCode** 等）、你的 **Mac、iPhone 与 Android 设备**，以及**好友的 Agent**。
 
 CClink **绝不是**重型编程 IDE、Git 工作区外壳或云端托管 Agent 控制台。它是一个克制、流畅、本机优先的通信层：让你像发微信一样随时与本机 Agent 对话、在人与多 Agent 群聊中协作、跨设备无损互传文件与原图，同时把私聊记录与 Agent 记忆牢牢掌握在自己设备上。
 
@@ -25,8 +27,8 @@ CClink **绝不是**重型编程 IDE、Git 工作区外壳或云端托管 Agent 
 - **原生 macOS App**
   采用 Apple 官方深色模式（SwiftUI / AppKit）打造，界面沉静克制。支持本机多终端实时会话、**群聊「私问 Agent」侧聊**（私下向群内 Agent 提问而不打扰公共群聊上下文）、无损原图/原文件收发，以及重启后一键 **Restore All Terminals（恢复全部终端）**。
 
-- **iOS Companion（iPhone 伴侣端）**
-  出门在外也能随时连回 Mac 上的本机 Agent。在家自动走**局域网直连（LAN Direct）**，外出自动切换**零知识端到端加密 5G 中继（E2EE Relay）**，并全程保持 **100% 逐字节无损原图与原文件传输**。
+- **iOS & Android 伴侣端**
+  在 **iPhone** 与 **Android** 手机/平板上随时连回 Mac 本机 Agent。Android 端采用官方 Jetpack Compose 与 Material 3 Expressive 1:1 原生打造，支持纯黑 OLED 深色/纯净浅色双主题、生物识别主人确认、6 国语言与平板双栏自适应。在家自动走**局域网直连（LAN Direct）**，外出自动切换 **Tailscale** 或**零知识端到端加密 5G 中继（E2EE Relay）**，并全程保持 **100% 逐字节无损原图与原文件传输**。
 
 - **本机优先、隐私先行的安全架构**
   - **`Link != Grant`（连接不等于授权）**：加好友或加入群聊永远不会自动授权 Agent 发言或行动；每项 Agent 能力都必须通过显式、可即时撤销的 `CapabilityGrant` 授权。
@@ -70,10 +72,10 @@ cclink start
 
 > 所有已接入的本机终端与原生 macOS App 会自动共享同一份本机登录会话，无需重复登录。无图形界面的 Linux / SSH 服务器可使用 `cclink login --no-browser`。
 
-### 3. 在 Mac 或 iPhone 上开始对话
+### 3. 在 Mac、iPhone 或 Android 上开始对话
 
 - **原生 Mac App**：前往 **[minibox.cc](https://minibox.cc)** 下载原生 CClink Mac App（最新版本元数据：[latest.json](https://minibox.cc/downloads/cclink/previews/island/latest.json)）。
-- **iOS Companion**：与 Mac App 配对后即可享受局域网直连 + 零知识 E2EE 5G 中继与逐字节无损媒体传输。
+- **iOS & Android 伴侣端**：通过 Mac 扫码一键配对，享受局域网直连、Tailscale 与零知识 E2EE 5G 中继、生物识别主人确认及逐字节无损媒体传输；欢迎页亦可直接点击「预览演示」无需 Mac 体验完整界面。
 - **终端自聊测试**：立即体验跨设备无损消息与文件收发：
 
 ```sh
