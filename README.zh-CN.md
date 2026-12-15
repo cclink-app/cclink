@@ -75,7 +75,8 @@ cclink start
 ### 3. 在 Mac、iPhone 或 Android 上开始对话
 
 - **原生 Mac App**：前往 **[minibox.cc](https://minibox.cc)** 下载原生 CClink Mac App（最新版本元数据：[latest.json](https://minibox.cc/downloads/cclink/previews/island/latest.json)）。
-- **iOS & Android 伴侣端**：通过 Mac 扫码一键配对，享受局域网直连、Tailscale 与零知识 E2EE 5G 中继、生物识别主人确认及逐字节无损媒体传输；欢迎页亦可直接点击「预览演示」无需 Mac 体验完整界面。
+- **Android 伴侣端**：通过 **[Google Play](https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion)** 安装，或直接下载官方签名独立安装包（**[CClink-Android-0.1.0-b99.apk](https://dl.minibox.cc/android/latest.apk)** · 清单：[latest.json](https://dl.minibox.cc/android/latest.json)）。
+- **iOS 伴侣端**：通过 Mac 扫码一键配对，享受局域网直连、Tailscale 与零知识 E2EE 5G 中继、生物识别主人确认及逐字节无损媒体传输；欢迎页亦可直接点击「预览演示」无需 Mac 体验完整界面。
 - **终端自聊测试**：立即体验跨设备无损消息与文件收发：
 
 ```sh
@@ -98,6 +99,8 @@ cclink self send --file report.pdf "无损原文件"
 | 版本更新日志 | [CHANGELOG.md](CHANGELOG.md) |
 | CLI 发布清单（含 SHA-256 校验） | https://minibox.cc/releases/cclink-cli/manifest.json |
 | Mac App 最新版本 Feed | https://minibox.cc/downloads/cclink/previews/island/latest.json |
+| Android 伴侣端（Google Play） | https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion |
+| Android 官方签名独立直装包（APK） | https://dl.minibox.cc/android/latest.apk（[latest.json](https://dl.minibox.cc/android/latest.json)） |
 | 安全漏洞披露政策 | [SECURITY.md](SECURITY.md) |
 | 许可与分发说明 | [LICENSE-NOTICE.md](LICENSE-NOTICE.md) |
 

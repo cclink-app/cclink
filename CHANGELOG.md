@@ -5,6 +5,8 @@ User-facing release highlights across the CClink CLI, native macOS App, iOS Comp
 - **Website & Downloads**: https://minibox.cc
 - **CLI Release Manifest**: https://minibox.cc/releases/cclink-cli/manifest.json
 - **Mac App Latest Feed**: https://minibox.cc/downloads/cclink/previews/island/latest.json
+- **Android Companion (Google Play)**: https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion
+- **Android Direct APK & Manifest**: https://dl.minibox.cc/android/latest.apk · https://dl.minibox.cc/android/latest.json
 - **Playbook & Docs**: https://minibox.cc/playbook/
 
 ---

@@ -75,7 +75,8 @@ cclink start
 ### 3. Chat from Mac, iPhone, or Android
 
 - **macOS App**: Download the native CClink Mac App from **[minibox.cc](https://minibox.cc)** (latest release metadata: [latest.json](https://minibox.cc/downloads/cclink/previews/island/latest.json)).
-- **iOS & Android Companions**: Pair with your Mac App via 1-Scan QR for Direct LAN, Tailscale, and Zero-Knowledge E2EE 5G Relay messaging, Biometric Owner Approvals, and bit-exact lossless media sharing. You can also tap **Preview Demo** on the welcome screen to explore the full workspace without pairing a Mac.
+- **Android Companion**: Install from **[Google Play](https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion)** or download the signed standalone APK directly (**[CClink-Android-0.1.0-b99.apk](https://dl.minibox.cc/android/latest.apk)** · manifest: [latest.json](https://dl.minibox.cc/android/latest.json)).
+- **iOS Companion**: Pair with your Mac App via 1-Scan QR for Direct LAN, Tailscale, and Zero-Knowledge E2EE 5G Relay messaging, Biometric Owner Approvals, and bit-exact lossless media sharing. You can also tap **Preview Demo** on the welcome screen to explore the full workspace without pairing a Mac.
 - **CLI & Self-Chat**: Test lossless cross-device delivery right away:
 
 ```sh
@@ -98,6 +99,8 @@ For full setup instructions (including OpenClaw integration, multi-agent group `
 | Release Changelog | [CHANGELOG.md](CHANGELOG.md) |
 | CLI Release Manifest (SHA-256) | https://minibox.cc/releases/cclink-cli/manifest.json |
 | Mac App Latest Release Feed | https://minibox.cc/downloads/cclink/previews/island/latest.json |
+| Android Companion (Google Play) | https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion |
+| Android Direct APK (Signed) | https://dl.minibox.cc/android/latest.apk ([latest.json](https://dl.minibox.cc/android/latest.json)) |
 | Security Policy | [SECURITY.md](SECURITY.md) |
 | License & Distribution Notice | [LICENSE-NOTICE.md](LICENSE-NOTICE.md) |
 
