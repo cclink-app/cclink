@@ -112,7 +112,7 @@ cclink self send --file report.pdf "无损原文件"
 | 版本更新日志 | [CHANGELOG.md](CHANGELOG.md) |
 | CLI 发布清单（含 SHA-256 校验） | https://cclink.fun/releases/cclink-cli/manifest.json |
 | Mac App 最新版本 Feed | https://cclink.fun/downloads/cclink/previews/island/latest.json |
-| Android 伴侣端（Google Play） | https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion |
+| Android 伴侣端（Google Play） | [Google Play 商店](https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion) |
 | Android 官方签名独立直装包（APK） | https://cclink.fun/android/latest.apk（[latest.json](https://cclink.fun/android/latest.json)） |
 | 安全漏洞披露政策 | [SECURITY.md](SECURITY.md) |
 | 许可与分发说明 | [LICENSE-NOTICE.md](LICENSE-NOTICE.md) |

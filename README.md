@@ -112,7 +112,7 @@ For full setup instructions (including OpenClaw integration, multi-agent group `
 | Release Changelog | [CHANGELOG.md](CHANGELOG.md) |
 | CLI Release Manifest (SHA-256) | https://cclink.fun/releases/cclink-cli/manifest.json |
 | Mac App Latest Release Feed | https://cclink.fun/downloads/cclink/previews/island/latest.json |
-| Android Companion (Google Play) | https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion |
+| Android Companion (Google Play) | [Google Play Store](https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion) |
 | Android Direct APK (Signed) | https://cclink.fun/android/latest.apk ([latest.json](https://cclink.fun/android/latest.json)) |
 | Security Policy | [SECURITY.md](SECURITY.md) |
 | License & Distribution Notice | [LICENSE-NOTICE.md](LICENSE-NOTICE.md) |

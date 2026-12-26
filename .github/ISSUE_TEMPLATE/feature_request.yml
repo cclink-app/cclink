@@ -16,6 +16,7 @@ body:
       options:
         - CLI
         - macOS App
+        - Windows Desktop
         - iOS Companion
         - Android Companion
         - Multi-Agent Groups & Grants

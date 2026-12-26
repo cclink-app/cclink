@@ -6,7 +6,7 @@ User-facing release highlights across the CClink CLI/Daemon, native macOS App, A
 - **GitHub Releases (Installers + SHA-256)**: https://github.com/cclink-app/cclink/releases
 - **CLI Release Manifest**: https://cclink.fun/releases/cclink-cli/manifest.json
 - **Mac App Latest Feed**: https://cclink.fun/downloads/cclink/previews/island/latest.json
-- **Android Companion (Google Play)**: https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion
+- **Android Companion (Google Play)**: [Google Play Store](https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion)
 - **Android Direct APK & Manifest**: https://cclink.fun/android/latest.apk · https://cclink.fun/android/latest.json
 - **Playbook & Docs**: https://cclink.fun/playbook/
 

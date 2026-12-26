@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report a bug in the CClink macOS App, iOS Companion, Android Companion, or CLI.
+description: Report a bug in the CClink macOS App, Windows Desktop, iOS Companion, Android Companion, or CLI.
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -17,6 +17,7 @@ body:
       description: Which CClink client or surface is affected?
       options:
         - macOS App
+        - Windows Desktop
         - iOS Companion
         - Android Companion
         - CLI (macOS)
@@ -31,7 +32,7 @@ body:
     attributes:
       label: App / CLI Version
       description: Run `cclink --version` or check the App About / Settings screen.
-      placeholder: "e.g., CLI 0.1.0-20261202r88 / Mac App 0.1.0 (b314) / iOS Companion 0.1.0 (b38) / Android Companion 0.1.0 (b99)"
+      placeholder: "e.g., CLI 0.1.0-20261225r235 / Mac App 0.1.0 (b442) / Windows 0.1.0 Preview / iOS 0.1.0 (b208) / Android 0.1.0 (b151)"
     validations:
       required: true
 
