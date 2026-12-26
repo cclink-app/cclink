@@ -27,7 +27,7 @@ If you cannot use GitHub Security Advisories, you may reach out to request a pri
 
 To help us reproduce and remediate the issue quickly, please include:
 
-1. **Affected Component**: CLI, macOS App, iOS Companion, or public edge (`minibox.cc`).
+1. **Affected Component**: CLI, macOS App, Windows Desktop, iOS/Android Companion, or public edge (`cclink.fun`).
 2. **Exact Version & Platform**: Output of `cclink --version` or the App build number, plus OS version.
 3. **Clear Reproduction Steps**: Minimal steps or proof-of-concept demonstrating the issue.
 4. **Impact Assessment**: What security boundary is affected (e.g., E2EE confidentiality, `Link != Grant` enforcement, local session isolation, binary integrity).

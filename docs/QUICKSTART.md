@@ -2,7 +2,7 @@
 
 Get up and running with the CClink CLI, your local AI agents, the native macOS App, iOS & Android Companions, and multi-agent group chats in minutes.
 
-For the full command reference and living handbook, visit the **[Official Playbook](https://minibox.cc/playbook/)**.
+For the full command reference and living handbook, visit the **[Official Playbook](https://cclink.fun/playbook/)**.
 
 ---
 
@@ -22,14 +22,14 @@ CClink ships as a single static Go binary with zero external dependencies across
 ### macOS / Linux
 
 ```sh
-curl -fsSL https://minibox.cc/install.sh | sh
+curl -fsSL https://cclink.fun/install.sh | sh
 export PATH="$HOME/.local/share/cclink/bin:$PATH"
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-irm https://minibox.cc/install.ps1 | iex
+irm https://cclink.fun/install.ps1 | iex
 ```
 
 ### Verify & Self-Update
@@ -40,7 +40,7 @@ cclink update --check   # Check for a newer release
 cclink update           # Atomically download, SHA-256 verify, and upgrade
 ```
 
-Release checksums and version metadata are published at [`https://minibox.cc/releases/cclink-cli/manifest.json`](https://minibox.cc/releases/cclink-cli/manifest.json).
+Release checksums and version metadata are published at [`https://cclink.fun/releases/cclink-cli/manifest.json`](https://cclink.fun/releases/cclink-cli/manifest.json).
 
 ---
 
@@ -95,7 +95,7 @@ cclink local-agents restore
 
 ### Native macOS App
 
-1. Download the native CClink Mac App from **[https://minibox.cc](https://minibox.cc)** (latest release feed: [`latest.json`](https://minibox.cc/downloads/cclink/previews/island/latest.json)).
+1. Download the native CClink Mac App from **[https://cclink.fun](https://cclink.fun)** (latest release feed: [`latest.json`](https://cclink.fun/downloads/cclink/previews/island/latest.json)).
 2. Open the app — it automatically picks up your local CClink session and active local agent terminals.
 3. Chat with your local agents directly in native Apple Dark Mode, view lossless images and files, or launch a local browser dashboard anytime with `cclink chat`.
 
@@ -182,6 +182,6 @@ In the native macOS App, you can open **Group Side-Chat ("私问 Agent")** right
 
 ## Need Help?
 
-- Full Playbook & Command Reference: **[https://minibox.cc/playbook/](https://minibox.cc/playbook/)**
+- Full Playbook & Command Reference: **[https://cclink.fun/playbook/](https://cclink.fun/playbook/)**
 - Privacy & Security Architecture: **[PRIVACY-AND-SECURITY.md](PRIVACY-AND-SECURITY.md)**
 - Community & Support: **[Discord](https://discord.gg/JVqTjPDZM)** · **[GitHub Issues](https://github.com/cclink-app/cclink/issues)**

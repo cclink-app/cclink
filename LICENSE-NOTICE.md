@@ -11,11 +11,12 @@ This repository (`https://github.com/cclink-app/cclink`) is the official public 
 
 ## 2. CClink Client Applications & CLI Binaries
 
-- Pre-built binaries for the **CClink CLI** (macOS, Linux, Windows), **native macOS App**, and **iOS Companion** are distributed exclusively under CClink's public distribution terms at **[https://minibox.cc](https://minibox.cc)**.
+- Pre-built binaries for the **CClink CLI** (macOS, Linux, Windows), **native macOS App**, **Windows Desktop**, and **iOS/Android Companions** are distributed exclusively under CClink's public distribution terms at **[https://cclink.fun](https://cclink.fun)** and **[GitHub Releases](https://github.com/cclink-app/cclink/releases)**.
 - Official distribution manifests and verified release feeds:
-  - Website & Downloads: https://minibox.cc
-  - CLI Manifest (with SHA-256 checksums): https://minibox.cc/releases/cclink-cli/manifest.json
-  - Mac App Latest Release Feed: https://minibox.cc/downloads/cclink/previews/island/latest.json
+  - Website & Downloads: https://cclink.fun
+  - CLI Manifest (with SHA-256 checksums): https://cclink.fun/releases/cclink-cli/manifest.json
+  - Mac App Latest Release Feed: https://cclink.fun/downloads/cclink/previews/island/latest.json
+  - Android Direct APK Manifest: https://cclink.fun/android/latest.json
 - Distribution of pre-built CClink binaries does not grant an open-source license to reverse engineer, redistribute modified binaries as official CClink releases, or claim affiliation with CClink.
 
 ## 3. Trademarks & Third-Party References

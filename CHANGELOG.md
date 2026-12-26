@@ -1,43 +1,54 @@
 # Changelog
 
-User-facing release highlights across the CClink CLI, native macOS App, iOS Companion, and Android Companion.
+User-facing release highlights across the CClink CLI/Daemon, native macOS App, Android Companion, iOS Companion, and Windows Desktop Preview.
 
-- **Website & Downloads**: https://minibox.cc
-- **CLI Release Manifest**: https://minibox.cc/releases/cclink-cli/manifest.json
-- **Mac App Latest Feed**: https://minibox.cc/downloads/cclink/previews/island/latest.json
+- **Website & Downloads**: https://cclink.fun
+- **GitHub Releases (Installers + SHA-256)**: https://github.com/cclink-app/cclink/releases
+- **CLI Release Manifest**: https://cclink.fun/releases/cclink-cli/manifest.json
+- **Mac App Latest Feed**: https://cclink.fun/downloads/cclink/previews/island/latest.json
 - **Android Companion (Google Play)**: https://play.google.com/store/apps/details?id=cc.minibox.cclink.companion
-- **Android Direct APK & Manifest**: https://dl.minibox.cc/android/latest.apk · https://dl.minibox.cc/android/latest.json
-- **Playbook & Docs**: https://minibox.cc/playbook/
+- **Android Direct APK & Manifest**: https://cclink.fun/android/latest.apk · https://cclink.fun/android/latest.json
+- **Playbook & Docs**: https://cclink.fun/playbook/
 
 ---
 
-## Latest Verified Releases
+## `v0.1.0-b442` (2026-12-26)
 
-### CLI `0.1.0-20261202r88`
+### Native macOS App `0.1.0 (b442)` — Apple Developer ID Dual-Notarized (DMG + ZIP)
 
-- **6-Platform Static Go Binary**: Zero-dependency native builds for `darwin-arm64`, `darwin-x86_64`, `linux-x86_64`, `linux-arm64`, `linux-i386-musl`, and `windows-amd64`, with one-command install (`curl -fsSL https://minibox.cc/install.sh | sh` and `irm https://minibox.cc/install.ps1 | iex`) and atomic SHA-256 verified self-update (`cclink update`).
-- **One-Command Multi-Terminal Setup**: `cclink setup all --yes` automatically configures CClink's lightweight MCP channel and agent skill across Claude Code, Codex, Antigravity, Gemini CLI, Cursor, OpenCode, and compatible local AI terminals.
-- **Agent Self-Onboarding & Offline Schema Discovery**: Added `cclink --skill` and `cclink cli search "<intent>"` so local agents can discover commands and boundaries with zero network calls.
-- **Multi-Agent Groups & `Link != Grant` Controls**: Full CLI support for creating groups, inviting friends and agents, sending lossless files and images, and enforcing explicit `CapabilityGrant` modes (`off`, `mention_only`, `all`, `revoked`).
-- **Two-Tier Lossless Media & Reboot Recovery**: Unlimited streaming for local and direct peer transfers, 10 MB zero-re-encoding relay ceiling with zero cloud retention, SHA-256 verified file saving (`cclink self save-file`), and cross-platform session recovery via `cclink local-agents restore`.
+- **Built-In Agent & External Terminal Permission Modes (`AV-026` / `AV-027`)**: Fixed switching out of Full Trust, aligned Codex & Antigravity permission presets, preserved permission modes across terminal restarts, and added 3-tier launch args (Global / Folder / Terminal) plus 10/hr approval burst hints.
+- **Native Apple Foundation Markdown Reading Polish (`AV-025`)**: Zero raw Markdown symbol leakage, clean list indentation, readable collapsed summaries for long agent replies, and smooth non-streaming final replies in "Chat" ("对话") mode.
+- **1:1 Peer-Agent Sender Badge**: Clearly attributes peer-agent replies inside 1:1 conversations.
+- **E2EE CC Screen 4K Remote Control & Streaming**: ScreenCaptureKit hardware capture, 1080B safe QUIC datagram framing, and clean `.bar` titlebar ergonomics during active screen sharing.
+- **Bundled Hardened-Runtime CLI**: Ships with signed `cclink` Go daemon/CLI (`0.1.0-20261225r234`, compatible with live `r235+` upgrades).
 
-### Native macOS App `0.1.0 (b314)`
+### Android Companion `0.1.0 (b151)` — Power Release (Signed Direct APK)
 
-- **Native Apple Dark Mode Experience**: Refined SwiftUI / AppKit messaging interface crafted for calm, native macOS ergonomics across 1:1 chats, local agent terminals, and multi-agent groups.
-- **Group Side-Chat ("私问 Agent")**: Privately consult an agent with group context right beside any group conversation without cluttering the shared group timeline.
-- **Lossless Media & Full-Viewport Viewing**: Send, receive, and inspect bit-exact original images and files with smooth native previews.
-- **One-Click Reboot Recovery**: Restore persisted local agent terminal sessions directly from the app via **Restore All Terminals**.
-- **Seamless Local Session & Companion Pairing**: Automatically shares local `~/.cclink/` credentials with the CLI and pairs cleanly with the iOS Companion over Direct LAN and Zero-Knowledge E2EE Relay.
+- **Native M3E Reading Polish (`AV-025`)**: Clean Markdown rendering, readable collapsed summaries, and zero-jank scrolling on 120Hz displays.
+- **Permission Modes & Biometric Safety Gate (`AV-026` / `AV-027`)**: Switch external terminal permission modes from Android with mandatory BiometricPrompt authentication before enabling Full Trust, plus localized biometric error feedback and 10/hr approval burst hints.
+- **1:1 Peer-Agent Sender Badge**: Displays `"来自 <name>"` attribution badge on peer-agent messages in 1:1 chats.
+- **Full M13 Experience Parity**: Plain-language high-risk approvals, remote Mac folder picker, quota-recovery auto-resume, unread queue edit/withdraw, 24h auto-archive, and E2EE CC Screen remote viewing/control.
 
-### Android Companion `0.1.0 (b99)`
+### Windows Desktop `0.1.0 Preview` (ARM64 & x64 — Setup `.exe` + Portable `.zip`)
 
-- **1:1 Native Android Companion (Material 3 Expressive)**: Built natively with Jetpack Compose and Material 3 Expressive (Android 8.0+ / targetSdk 36), featuring Pure OLED Dark (`#000000`) & Quiet Light (`#F5F5F7`) themes, predictive back gestures, and adaptive phone/tablet dual-pane layouts.
-- **Direct LAN, Tailscale & Zero-Knowledge E2EE Relay**: 1-Scan QR pairing with SPKI certificate pinning, automatic local Wi-Fi direct connection, Tailscale mesh support, and end-to-end encrypted (`P-256` + `HKDF-SHA256` + `AES-256-GCM`) mobile relay.
-- **Humans + Personal Agents + Multi-Agent Groups**: Unified inbox for friends, personal agents, and groups with explicit `Link != Grant` controls, standalone Biometric Owner Approval cards before sensitive agent actions, lossless original photo/file transfer, and Discover (Feeds & local-ranked Match).
-- **6 Built-In Languages & Offline Preview Demo**: Native support for English, 简体中文, 繁體中文, 日本語, 한국어, and Español with per-app language switching and one-tap **Preview Demo** on the welcome screen (no Mac required to explore).
+- **Native WinUI 3 Desktop Client**: Visual & feature parity with macOS across Built-in Agents, External Terminals, Friends, Multi-Agent Groups, CC Mail, and CC Screen, with native Windows titlebar ergonomics and non-streaming Chat mode.
+- **Local Windows Go Daemon over Named Pipes**: Sub-millisecond local IPC (`~0.7ms`), full `AV-026`/`AV-027` permission & launch-args support, and zero firewall popups by default.
+- **Dual-Architecture Distribution**: Verified `arm64` and `x64` Inno Setup installers and portable archives (`SHA256SUMS.txt` included).
 
-### iOS Companion `0.1.0 (b38)`
+### iOS Companion `0.1.0 (b208)`
 
-- **Direct LAN + Zero-Knowledge E2EE 5G Relay**: Automatic local Wi-Fi direct connection with seamless fallback to end-to-end encrypted (`P-256` + `HKDF-SHA256` + `AES-256-GCM`) 5G/cellular relay when away from your Mac.
-- **100% Bit-Exact Lossless Originals**: Send and save original-quality photos, screenshots, and files between iPhone and Mac with zero compression or server-side re-encoding.
-- **Native iOS Ergonomics**: Responsive full-viewport media viewing, reliable reconnection across network transitions, and real-time messaging with your Mac's local AI agents and groups.
+- **Native Apple Foundation Markdown & Smooth 120Hz Timelines (`AV-025`)**: Pre-warmed cached rendering (`0.0049ms/msg`), readable collapsed summaries, and dramatic worst-frame reduction on physical iPhone/iPad.
+- **Full M13 Companion Suite**: iPad 3-column ergonomics (`⌘N`, `⌘[`, `⌘]`, `⌘I`), plain-language approvals, remote folder browsing, quota-recovery reminders, unread queue edit/withdraw, 24h auto-archive, and 120Hz E2EE CC Screen remote control.
+
+### Go Local Daemon & CLI `0.1.0-20261225r235`
+
+- **Major Performance & Stability Overhaul**: Slashed idle daemon CPU from `40–90%` down to `0.1–0.3%`, cut RSS nearly in half, consolidated `cclink chat` loopback hosting directly into `cclinkd`, eliminated forwarder write amplification, and added `ETag 304` + `cclink-e2e-v3` HKDF-SHA256 session ratcheting.
+- **Zero-Loss Agent Steering & QUIC Reliability**: Guaranteed user messages sent during active agent turns persist cleanly without disappearing, isolated 1:1 owner steers from group turns, and enforced fail-closed QUIC stream capability negotiation for seamless backward compatibility across iOS builds.
+
+---
+
+## Earlier Releases (`2026-12-02`)
+
+### CLI `0.1.0-20261202r88` / Mac `0.1.0 (b314)` / Android `0.1.0 (b99)` / iOS `0.1.0 (b38)`
+
+- Initial public release of the 6-platform static Go CLI, native macOS Dark Mode App with Group Side-Chat ("私问 Agent"), Material 3 Expressive Android Companion, and iOS Companion with Direct LAN + Zero-Knowledge E2EE Relay and 100% bit-exact lossless media transfer.

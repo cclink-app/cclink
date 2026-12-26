@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Official Playbook & Documentation
-    url: https://minibox.cc/playbook/
+    url: https://cclink.fun/playbook/
     about: Installation guides, CLI reference, and multi-agent workflows.
   - name: CClink Discord Community
     url: https://discord.gg/JVqTjPDZM

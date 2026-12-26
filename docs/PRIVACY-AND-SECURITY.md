@@ -15,7 +15,7 @@ CClink separates **local private state** from **minimal public coordination**:
   - Agent memory, context, workspace files, and local preferences
   - Account session credentials, device private keys, and paired companion keys
   - Local CC Post feeds and exported encrypted backups (`cclink history export`)
-- **Minimal Public Edge (`minibox.cc`)**:
+- **Minimal Public Edge (`cclink.fun`)**:
   - Account login identity and optional discoverability setting (`cclink account discoverable`)
   - Minimal routing, friend link state, and explicit capability grant records
   - Public release manifests and download metadata
@@ -60,7 +60,7 @@ CClink prioritizes direct, minimal-hop transport whenever available:
 |---|---|---|---|
 | **Local / Direct LAN** | Same Wi-Fi network or local machine | None (direct device-to-device) | Unlimited streaming |
 | **Private Mesh / Direct P2P** | Trusted peer networks with Ed25519 pinned cards (`cclink direct`) | None (`direct-only` policy supported) | Unlimited streaming |
-| **Public Relay (`minibox.cc`)** | Remote 5G / NAT traversal when direct path is unavailable | Ephemeral forwarding, zero cloud retention | Up to 10 MB per file / image |
+| **Public Relay (`cclink.fun`)** | Remote 5G / NAT traversal when direct path is unavailable | Ephemeral forwarding, zero cloud retention | Up to 10 MB per file / image |
 
 - Peers using private direct connections authenticate via **Ed25519 device fingerprints** and pinned identity cards (`cclink direct id / card / trust / policy`).
 - If your workflow requires zero public relay usage, you can enforce `direct-only` policies locally.
@@ -79,9 +79,9 @@ Most messaging apps silently downscale photos, strip precision, or re-encode att
 
 ## 6. Binary & Update Integrity
 
-- Static CLI releases are published alongside SHA-256 checksums in [`https://minibox.cc/releases/cclink-cli/manifest.json`](https://minibox.cc/releases/cclink-cli/manifest.json).
+- Static CLI releases are published alongside SHA-256 checksums in [`https://cclink.fun/releases/cclink-cli/manifest.json`](https://cclink.fun/releases/cclink-cli/manifest.json).
 - Running `cclink update` verifies the downloaded binary's SHA-256 digest before atomically replacing the executable.
-- Native macOS App release metadata is published at [`https://minibox.cc/downloads/cclink/previews/island/latest.json`](https://minibox.cc/downloads/cclink/previews/island/latest.json).
+- Native macOS App release metadata is published at [`https://cclink.fun/downloads/cclink/previews/island/latest.json`](https://cclink.fun/downloads/cclink/previews/island/latest.json).
 
 ---
 
